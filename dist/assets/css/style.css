@@ -1,0 +1,87 @@
+/* Custom Styles for Progress Computer Education */
+
+:root {
+    --primary: #0ea5e9;
+    --secondary: #6366f1;
+    --accent: #f43f5e;
+    --dark: #0f172a;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--dark);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #1e293b;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--primary);
+}
+
+/* Selection */
+::selection {
+    background: var(--primary);
+    color: white;
+}
+
+/* Smooth Body Transitions */
+body {
+    transition: background-color 0.5s ease;
+}
+
+/* Nav Background on Scroll */
+nav.scrolled {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+nav.scrolled .glass {
+    background: rgba(15, 23, 42, 0.9);
+    border-color: rgba(14, 165, 233, 0.2);
+    box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+}
+
+/* Animations hooks */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+/* Floating Shapes Animation */
+@keyframes float {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-20px) scale(1.05); }
+}
+
+.animate-float {
+    animation: float 10s ease-in-out infinite;
+}
+
+/* Glassmorphism Overrides */
+.glass {
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+/* Form Styling */
+input:-webkit-autofill,
+input:-webkit-autofill:hover, 
+input:-webkit-autofill:focus {
+    -webkit-text-fill-color: white;
+    -webkit-box-shadow: 0 0 0px 1000px rgba(15, 23, 42, 0.9) inset;
+    transition: background-color 5000s ease-in-out 0s;
+}
+
+/* Responsive fixes */
+@media (max-width: 768px) {
+    .glass {
+        border-radius: 1.5rem;
+    }
+}
